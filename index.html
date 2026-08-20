@@ -1,0 +1,1944 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Palak Bhuria — Digital Marketing × Operations</title>
+
+<meta name="description"
+content="Palak Bhuria — MBA student specializing in Digital Marketing and Operations. Explore projects, internships, skills and experience through an interactive cosmic portfolio.">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Inter,Arial,Helvetica,sans-serif;
+  background:#020308;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* =========================
+   SPACE BACKGROUND
+========================= */
+
+.space{
+  position:fixed;
+  inset:0;
+  z-index:-10;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 50% 50%,rgba(36,45,75,.25),transparent 30%),
+    radial-gradient(circle at 15% 30%,rgba(65,34,105,.18),transparent 30%),
+    radial-gradient(circle at 80% 70%,rgba(10,50,100,.18),transparent 30%),
+    #020308;
+}
+
+/* Milky Way */
+
+.milky-way{
+  position:absolute;
+  width:160%;
+  height:45%;
+  left:-30%;
+  top:30%;
+  transform:rotate(-13deg);
+  background:
+    radial-gradient(ellipse at center,
+      rgba(255,255,255,.13) 0%,
+      rgba(140,160,255,.09) 15%,
+      rgba(90,100,200,.05) 30%,
+      transparent 70%);
+  filter:blur(18px);
+  animation:galaxyDrift 30s linear infinite alternate;
+}
+
+@keyframes galaxyDrift{
+  from{
+    transform:translateX(-3%) rotate(-13deg);
+  }
+  to{
+    transform:translateX(3%) rotate(-13deg);
+  }
+}
+
+/* Stars */
+
+.stars,
+.stars2,
+.stars3{
+  position:absolute;
+  inset:0;
+  background-repeat:repeat;
+  pointer-events:none;
+}
+
+.stars{
+  opacity:.85;
+  background-image:
+    radial-gradient(circle,white 1px,transparent 1.5px);
+  background-size:83px 91px;
+  animation:starsMove 80s linear infinite;
+}
+
+.stars2{
+  opacity:.55;
+  background-image:
+    radial-gradient(circle,rgba(255,255,255,.9) 1px,transparent 1.5px);
+  background-size:137px 119px;
+  animation:starsMove 120s linear infinite reverse;
+}
+
+.stars3{
+  opacity:.3;
+  background-image:
+    radial-gradient(circle,rgba(180,200,255,.9) 1px,transparent 1.5px);
+  background-size:191px 171px;
+  animation:starsMove 150s linear infinite;
+}
+
+@keyframes starsMove{
+  from{
+    transform:translateY(0);
+  }
+  to{
+    transform:translateY(-100px);
+  }
+}
+
+/* Twinkling stars */
+
+.twinkle{
+  position:absolute;
+  width:3px;
+  height:3px;
+  border-radius:50%;
+  background:white;
+  box-shadow:0 0 8px white;
+  animation:twinkle 2s ease-in-out infinite;
+}
+
+@keyframes twinkle{
+  0%,100%{opacity:.2;transform:scale(.6)}
+  50%{opacity:1;transform:scale(1.4)}
+}
+
+/* =========================
+   SOLAR SYSTEM
+========================= */
+
+.solar-system{
+  position:fixed;
+  width:850px;
+  height:850px;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  z-index:-5;
+  pointer-events:none;
+  transition:transform .2s ease-out;
+}
+
+.sun{
+  position:absolute;
+  width:115px;
+  height:115px;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  border-radius:50%;
+  background:
+    radial-gradient(circle at 35% 30%,
+      #fff8c9 0%,
+      #ffd95a 20%,
+      #ff9e22 48%,
+      #f35d12 70%,
+      #a91e08 100%);
+  box-shadow:
+    0 0 30px #ffb42b,
+    0 0 70px rgba(255,140,20,.8),
+    0 0 150px rgba(255,90,10,.4);
+  animation:sunPulse 4s ease-in-out infinite;
+}
+
+.sun:before{
+  content:"";
+  position:absolute;
+  inset:-28px;
+  border-radius:50%;
+  border:2px solid rgba(255,180,70,.12);
+  box-shadow:0 0 30px rgba(255,150,40,.25);
+}
+
+@keyframes sunPulse{
+  0%,100%{
+    transform:translate(-50%,-50%) scale(1);
+  }
+  50%{
+    transform:translate(-50%,-50%) scale(1.04);
+  }
+}
+
+/* Orbit */
+
+.orbit{
+  position:absolute;
+  left:50%;
+  top:50%;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+}
+
+.orbit1{width:180px;height:180px;}
+.orbit2{width:280px;height:280px;}
+.orbit3{width:390px;height:390px;}
+.orbit4{width:510px;height:510px;}
+.orbit5{width:650px;height:650px;}
+.orbit6{width:790px;height:790px;}
+
+/* Planets */
+
+.planet-orbit{
+  position:absolute;
+  left:50%;
+  top:50%;
+  border-radius:50%;
+  animation:orbit linear infinite;
+}
+
+.planet{
+  position:absolute;
+  border-radius:50%;
+  transform:translateX(-50%);
+  box-shadow:
+    inset -10px -10px 18px rgba(0,0,0,.55),
+    0 0 15px rgba(255,255,255,.12);
+}
+
+.planet1{
+  width:17px;
+  height:17px;
+  background:linear-gradient(135deg,#b8b8b8,#4c5362);
+}
+
+.planet2{
+  width:25px;
+  height:25px;
+  background:linear-gradient(135deg,#f4d29b,#bd702b,#6c3318);
+}
+
+.planet3{
+  width:34px;
+  height:34px;
+  background:linear-gradient(135deg,#6fb7df,#2866a5,#16335d);
+}
+
+.planet4{
+  width:29px;
+  height:29px;
+  background:linear-gradient(135deg,#e3a46b,#a84729,#641e17);
+}
+
+.planet5{
+  width:48px;
+  height:48px;
+  background:linear-gradient(135deg,#f1c47d,#b47736,#68451e);
+}
+
+.planet6{
+  width:42px;
+  height:42px;
+  background:linear-gradient(135deg,#d8bd83,#866c48,#423c30);
+}
+
+/* Saturn ring */
+
+.saturn{
+  width:44px;
+  height:44px;
+  background:linear-gradient(135deg,#d9c08c,#806640,#433928);
+}
+
+.saturn:after{
+  content:"";
+  position:absolute;
+  width:68px;
+  height:18px;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%) rotate(-17deg);
+  border:4px solid rgba(215,190,135,.7);
+  border-radius:50%;
+  box-shadow:0 0 5px rgba(255,220,160,.25);
+}
+
+@keyframes orbit{
+  from{
+    transform:translate(-50%,-50%) rotate(0deg);
+  }
+  to{
+    transform:translate(-50%,-50%) rotate(360deg);
+  }
+}
+
+.po1{
+  width:180px;
+  height:180px;
+  animation-duration:12s;
+}
+
+.po2{
+  width:280px;
+  height:280px;
+  animation-duration:19s;
+}
+
+.po3{
+  width:390px;
+  height:390px;
+  animation-duration:28s;
+}
+
+.po4{
+  width:510px;
+  height:510px;
+  animation-duration:39s;
+}
+
+.po5{
+  width:650px;
+  height:650px;
+  animation-duration:54s;
+}
+
+.po6{
+  width:790px;
+  height:790px;
+  animation-duration:70s;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav{
+  position:fixed;
+  top:20px;
+  left:50%;
+  transform:translateX(-50%);
+  width:min(92%,1000px);
+  padding:13px 20px;
+  border:1px solid rgba(255,255,255,.12);
+  background:rgba(3,5,12,.45);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  border-radius:50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:100;
+}
+
+.logo{
+  font-size:17px;
+  font-weight:800;
+  letter-spacing:2px;
+  color:#fff;
+}
+
+.logo span{
+  color:#ffc85a;
+}
+
+.nav-links{
+  display:flex;
+  gap:24px;
+  list-style:none;
+}
+
+.nav-links a{
+  color:rgba(255,255,255,.75);
+  text-decoration:none;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:1px;
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#ffd56a;
+  text-shadow:0 0 15px rgba(255,190,60,.7);
+}
+
+/* =========================
+   COMMON
+========================= */
+
+section{
+  min-height:100vh;
+  padding:120px 7%;
+  display:flex;
+  align-items:center;
+  position:relative;
+}
+
+.container{
+  width:min(1150px,100%);
+  margin:auto;
+}
+
+.glass{
+  background:rgba(8,11,22,.5);
+  border:1px solid rgba(255,255,255,.1);
+  backdrop-filter:blur(15px);
+  -webkit-backdrop-filter:blur(15px);
+  border-radius:28px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+  text-align:center;
+  justify-content:center;
+}
+
+.hero-content{
+  max-width:900px;
+  position:relative;
+  z-index:2;
+}
+
+.eyebrow{
+  display:inline-block;
+  padding:8px 17px;
+  border:1px solid rgba(255,205,90,.3);
+  border-radius:50px;
+  color:#ffd66d;
+  font-size:11px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  background:rgba(255,180,50,.05);
+  margin-bottom:28px;
+}
+
+.hero h1{
+  font-size:clamp(52px,10vw,120px);
+  line-height:.92;
+  letter-spacing:-5px;
+  font-weight:900;
+  background:linear-gradient(
+    120deg,
+    #fff 20%,
+    #ffd36a 45%,
+    #fff 65%,
+    #aeb9ff 90%
+  );
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  text-shadow:0 0 50px rgba(255,190,70,.08);
+}
+
+.hero h2{
+  margin-top:25px;
+  font-size:clamp(18px,3vw,30px);
+  font-weight:400;
+  color:#d7dbea;
+}
+
+.hero h2 span{
+  color:#ffc95b;
+}
+
+.hero p{
+  max-width:650px;
+  margin:25px auto 35px;
+  color:#aeb3c5;
+  line-height:1.8;
+  font-size:15px;
+}
+
+.hero-buttons{
+  display:flex;
+  justify-content:center;
+  gap:14px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  text-decoration:none;
+  color:white;
+  padding:14px 25px;
+  border-radius:50px;
+  font-size:13px;
+  font-weight:700;
+  transition:.35s;
+  display:inline-block;
+}
+
+.btn-primary{
+  background:linear-gradient(135deg,#ffc44e,#e98519);
+  color:#140b02;
+  box-shadow:0 0 30px rgba(255,170,45,.25);
+}
+
+.btn-primary:hover{
+  transform:translateY(-4px);
+  box-shadow:0 0 45px rgba(255,170,45,.5);
+}
+
+.btn-outline{
+  border:1px solid rgba(255,255,255,.2);
+  background:rgba(255,255,255,.04);
+}
+
+.btn-outline:hover{
+  border-color:#ffc85b;
+  color:#ffc85b;
+  transform:translateY(-4px);
+}
+
+.scroll-hint{
+  position:absolute;
+  bottom:25px;
+  left:50%;
+  transform:translateX(-50%);
+  color:#777e92;
+  font-size:10px;
+  letter-spacing:3px;
+}
+
+/* =========================
+   SECTION HEADERS
+========================= */
+
+.section-title{
+  margin-bottom:45px;
+}
+
+.section-title small{
+  color:#ffc95b;
+  letter-spacing:4px;
+  text-transform:uppercase;
+  font-size:10px;
+}
+
+.section-title h2{
+  font-size:clamp(35px,5vw,62px);
+  margin-top:10px;
+  letter-spacing:-2px;
+}
+
+.section-title p{
+  color:#969caf;
+  margin-top:12px;
+  max-width:650px;
+  line-height:1.7;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1.5fr;
+  gap:25px;
+}
+
+.about-card{
+  padding:38px;
+}
+
+.about-card h3{
+  font-size:25px;
+  margin-bottom:18px;
+}
+
+.about-card p{
+  color:#aeb3c2;
+  line-height:1.85;
+  font-size:14px;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+  margin-top:25px;
+}
+
+.stat{
+  padding:20px;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:18px;
+  background:rgba(255,255,255,.025);
+}
+
+.stat strong{
+  display:block;
+  font-size:27px;
+  color:#ffc85b;
+}
+
+.stat span{
+  font-size:11px;
+  color:#858c9f;
+}
+
+/* =========================
+   EXPERIENCE
+========================= */
+
+.timeline{
+  position:relative;
+  padding-left:30px;
+}
+
+.timeline:before{
+  content:"";
+  position:absolute;
+  left:5px;
+  top:0;
+  bottom:0;
+  width:1px;
+  background:linear-gradient(
+    transparent,
+    #ffc85b,
+    transparent
+  );
+}
+
+.experience-card{
+  padding:30px;
+  margin-bottom:25px;
+  position:relative;
+}
+
+.experience-card:before{
+  content:"";
+  position:absolute;
+  width:10px;
+  height:10px;
+  background:#ffc85b;
+  border-radius:50%;
+  left:-30px;
+  top:37px;
+  box-shadow:0 0 15px #ffc85b;
+}
+
+.experience-card h3{
+  font-size:22px;
+}
+
+.experience-card .company{
+  color:#ffc85b;
+  margin-top:6px;
+  font-size:13px;
+}
+
+.experience-card .date{
+  color:#777e91;
+  font-size:11px;
+  margin-top:6px;
+}
+
+.experience-card ul{
+  margin-top:18px;
+  padding-left:18px;
+}
+
+.experience-card li{
+  color:#aeb3c3;
+  line-height:1.7;
+  margin-bottom:8px;
+  font-size:13px;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+
+.project{
+  padding:30px;
+  position:relative;
+  overflow:hidden;
+  transition:.4s;
+}
+
+.project:hover{
+  transform:translateY(-8px);
+  border-color:rgba(255,195,80,.35);
+  box-shadow:0 20px 60px rgba(0,0,0,.35);
+}
+
+.project-number{
+  color:#ffc85b;
+  font-size:11px;
+  letter-spacing:2px;
+}
+
+.project h3{
+  margin:15px 0 7px;
+  font-size:23px;
+}
+
+.project .category{
+  color:#8c93a7;
+  font-size:11px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.project p{
+  color:#aab0c0;
+  font-size:13px;
+  line-height:1.7;
+  margin-top:17px;
+}
+
+.project-result{
+  margin-top:20px;
+  padding-top:17px;
+  border-top:1px solid rgba(255,255,255,.08);
+  color:#ffc85b;
+  font-weight:700;
+  font-size:13px;
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills-wrap{
+  display:flex;
+  flex-wrap:wrap;
+  gap:13px;
+}
+
+.skill{
+  position:relative;
+  padding:13px 19px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:50px;
+  background:rgba(255,255,255,.035);
+  color:#d9dce7;
+  font-size:12px;
+  cursor:default;
+  transition:.35s;
+}
+
+.skill:hover{
+  transform:translateY(-7px) scale(1.04);
+  color:#171007;
+  background:#ffc85b;
+  border-color:#ffc85b;
+  box-shadow:0 10px 30px rgba(255,180,50,.3);
+}
+
+.skill:after{
+  content:"";
+  position:absolute;
+  left:50%;
+  bottom:-38px;
+  transform:translateX(-50%) translateY(5px);
+  width:max-content;
+  max-width:190px;
+  padding:8px 11px;
+  border-radius:8px;
+  background:#10131d;
+  color:#aeb4c7;
+  border:1px solid rgba(255,255,255,.1);
+  font-size:10px;
+  opacity:0;
+  pointer-events:none;
+  transition:.25s;
+}
+
+.skill:hover:after{
+  opacity:1;
+  transform:translateX(-50%) translateY(0);
+}
+
+/* =========================
+   EDUCATION
+========================= */
+
+.education-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+
+.education-card{
+  padding:28px;
+}
+
+.education-card .year{
+  color:#ffc85b;
+  font-size:11px;
+  letter-spacing:2px;
+}
+
+.education-card h3{
+  margin-top:13px;
+  font-size:19px;
+}
+
+.education-card p{
+  color:#9ba1b2;
+  font-size:12px;
+  line-height:1.6;
+  margin-top:8px;
+}
+
+/* =========================
+   CERTIFICATES
+========================= */
+
+.certificates{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+}
+
+.certificate{
+  padding:22px;
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+
+.cert-icon{
+  width:43px;
+  height:43px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:rgba(255,200,90,.1);
+  color:#ffc85b;
+  font-size:20px;
+}
+
+.certificate h4{
+  font-size:14px;
+}
+
+.certificate p{
+  color:#777f92;
+  font-size:11px;
+  margin-top:5px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact{
+  text-align:center;
+  justify-content:center;
+}
+
+.contact-box{
+  padding:65px 30px;
+  max-width:850px;
+  margin:auto;
+}
+
+.contact-box h2{
+  font-size:clamp(38px,6vw,70px);
+  letter-spacing:-3px;
+}
+
+.contact-box p{
+  color:#a5abbb;
+  margin:18px auto 30px;
+  max-width:550px;
+  line-height:1.7;
+}
+
+.contact-links{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.contact-link{
+  padding:12px 18px;
+  border-radius:30px;
+  border:1px solid rgba(255,255,255,.12);
+  color:#dfe2ea;
+  text-decoration:none;
+  font-size:12px;
+  transition:.3s;
+}
+
+.contact-link:hover{
+  color:#ffc85b;
+  border-color:#ffc85b;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+  padding:30px;
+  text-align:center;
+  color:#62697c;
+  font-size:10px;
+  letter-spacing:1px;
+}
+
+/* =========================
+   REVEAL
+========================= */
+
+.reveal{
+  opacity:0;
+  transform:translateY(35px);
+  transition:opacity .8s ease,transform .8s ease;
+}
+
+.reveal.active{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:850px){
+
+  .solar-system{
+    width:600px;
+    height:600px;
+  }
+
+  .orbit1{width:130px;height:130px;}
+  .orbit2{width:200px;height:200px;}
+  .orbit3{width:290px;height:290px;}
+  .orbit4{width:380px;height:380px;}
+  .orbit5{width:490px;height:490px;}
+  .orbit6{width:590px;height:590px;}
+
+  .po1{width:130px;height:130px;}
+  .po2{width:200px;height:200px;}
+  .po3{width:290px;height:290px;}
+  .po4{width:380px;height:380px;}
+  .po5{width:490px;height:490px;}
+  .po6{width:590px;height:590px;}
+
+  .about-grid{
+    grid-template-columns:1fr;
+  }
+
+  .education-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+@media(max-width:650px){
+
+  nav{
+    top:10px;
+    padding:11px 15px;
+  }
+
+  .nav-links{
+    display:none;
+  }
+
+  .hero h1{
+    letter-spacing:-3px;
+  }
+
+  section{
+    padding:100px 5%;
+  }
+
+  .projects-grid{
+    grid-template-columns:1fr;
+  }
+
+  .certificates{
+    grid-template-columns:1fr;
+  }
+
+  .about-card,
+  .experience-card,
+  .project,
+  .education-card{
+    padding:23px;
+  }
+
+  .solar-system{
+    width:470px;
+    height:470px;
+    opacity:.65;
+  }
+
+  .orbit1{width:100px;height:100px;}
+  .orbit2{width:155px;height:155px;}
+  .orbit3{width:225px;height:225px;}
+  .orbit4{width:300px;height:300px;}
+  .orbit5{width:385px;height:385px;}
+  .orbit6{width:455px;height:455px;}
+
+  .po1{width:100px;height:100px;}
+  .po2{width:155px;height:155px;}
+  .po3{width:225px;height:225px;}
+  .po4{width:300px;height:300px;}
+  .po5{width:385px;height:385px;}
+  .po6{width:455px;height:455px;}
+
+  .sun{
+    width:75px;
+    height:75px;
+  }
+}
+
+/* Accessibility */
+
+@media(prefers-reduced-motion:reduce){
+  *,
+  *::before,
+  *::after{
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    scroll-behavior:auto!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     MOVING SPACE
+========================= -->
+
+<div class="space">
+
+  <div class="milky-way"></div>
+
+  <div class="stars"></div>
+  <div class="stars2"></div>
+  <div class="stars3"></div>
+
+  <span class="twinkle" style="left:12%;top:19%;animation-delay:.2s"></span>
+  <span class="twinkle" style="left:27%;top:72%;animation-delay:1s"></span>
+  <span class="twinkle" style="left:72%;top:20%;animation-delay:.5s"></span>
+  <span class="twinkle" style="left:88%;top:65%;animation-delay:1.5s"></span>
+  <span class="twinkle" style="left:61%;top:83%;animation-delay:.8s"></span>
+  <span class="twinkle" style="left:43%;top:11%;animation-delay:1.2s"></span>
+
+  <div class="solar-system" id="solarSystem">
+
+    <div class="orbit orbit1"></div>
+    <div class="orbit orbit2"></div>
+    <div class="orbit orbit3"></div>
+    <div class="orbit orbit4"></div>
+    <div class="orbit orbit5"></div>
+    <div class="orbit orbit6"></div>
+
+    <div class="sun"></div>
+
+    <div class="planet-orbit po1">
+      <div class="planet planet1"></div>
+    </div>
+
+    <div class="planet-orbit po2">
+      <div class="planet planet2"></div>
+    </div>
+
+    <div class="planet-orbit po3">
+      <div class="planet planet3"></div>
+    </div>
+
+    <div class="planet-orbit po4">
+      <div class="planet planet4"></div>
+    </div>
+
+    <div class="planet-orbit po5">
+      <div class="planet planet5"></div>
+    </div>
+
+    <div class="planet-orbit po6">
+      <div class="planet saturn"></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- =========================
+     NAV
+========================= -->
+
+<nav>
+
+  <div class="logo">
+    PALAK<span>.</span>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="#about">ABOUT</a></li>
+    <li><a href="#experience">EXPERIENCE</a></li>
+    <li><a href="#projects">PROJECTS</a></li>
+    <li><a href="#skills">SKILLS</a></li>
+    <li><a href="#education">EDUCATION</a></li>
+    <li><a href="#contact">CONTACT</a></li>
+  </ul>
+
+</nav>
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="eyebrow">
+      Welcome to my universe
+    </div>
+
+    <h1>PALAK<br>BHURIA</h1>
+
+    <h2>
+      Digital Marketing <span>×</span> Operations
+    </h2>
+
+    <p>
+      MBA student combining creativity, marketing strategy,
+      analytics and operational thinking to turn ideas into
+      meaningful business outcomes.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-primary">
+        Explore My Projects
+      </a>
+
+      <a href="#contact" class="btn btn-outline">
+        Connect With Me
+      </a>
+    </div>
+
+  </div>
+
+  <div class="scroll-hint">
+    SCROLL TO EXPLORE
+  </div>
+
+</section>
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section id="about">
+
+  <div class="container reveal">
+
+    <div class="section-title">
+      <small>01 — About Me</small>
+      <h2>More than a resume.</h2>
+      <p>
+        A glimpse into the person behind the projects,
+        strategies and numbers.
+      </p>
+    </div>
+
+    <div class="about-grid">
+
+      <div class="glass about-card">
+
+        <h3>My Orbit</h3>
+
+        <p>
+          I am an MBA student specializing in Digital Marketing
+          and Operations, with a strong interest in branding,
+          analytics, business strategy and process improvement.
+        </p>
+
+        <div class="stats">
+
+          <div class="stat">
+            <strong>8.1</strong>
+            <span>MBA Academic Score</span>
+          </div>
+
+          <div class="stat">
+            <strong>400+</strong>
+            <span>4M Forms Managed</span>
+          </div>
+
+          <div class="stat">
+            <strong>₹12K</strong>
+            <span>Rootsy Project Revenue</span>
+          </div>
+
+          <div class="stat">
+            <strong>4.56%</strong>
+            <span>Lemura Conversion Rate</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="glass about-card">
+
+        <h3>How I Think</h3>
+
+        <p>
+          Marketing gives me the space to understand people,
+          build brands and communicate ideas. Operations gives me
+          the opportunity to understand systems, processes and
+          efficiency.
+        </p>
+
+        <br>
+
+        <p>
+          I enjoy working where these two worlds meet —
+          using creativity supported by data and structured
+          problem solving.
+        </p>
+
+        <br>
+
+        <p>
+          My goal is to keep learning, experimenting and creating
+          measurable business impact.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+     EXPERIENCE
+========================= -->
+
+<section id="experience">
+
+  <div class="container reveal">
+
+    <div class="section-title">
+      <small>02 — Experience</small>
+      <h2>My missions.</h2>
+      <p>
+        Real-world experience across operations,
+        quality management and production processes.
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="glass experience-card">
+
+        <h3>Operations Intern</h3>
+
+        <div class="company">
+          APJ Investments Private Limited · Rudrapur
+        </div>
+
+        <div class="date">
+          Jun 2026 — Jul 2026
+        </div>
+
+        <ul>
+          <li>
+            Updated production planning records, maintained
+            50+ ERP data records and managed documentation.
+          </li>
+
+          <li>
+            Processed and maintained 400+ 4M Change Management
+            forms while ensuring compliance with quality standards.
+          </li>
+
+          <li>
+            Conducted quality inspections using check sheets
+            and maintained rejection and inspection records in Excel.
+          </li>
+
+          <li>
+            Developed practical exposure to PPC, Quality Management,
+            ERP Systems and Microsoft Excel.
+          </li>
+        </ul>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+     PROJECTS
+========================= -->
+
+<section id="projects">
+
+  <div class="container reveal">
+
+    <div class="section-title">
+      <small>03 — Projects</small>
+      <h2>Explore my planets.</h2>
+      <p>
+        Every project represents a different problem,
+        strategy and learning experience.
+      </p>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="glass project">
+
+        <div class="project-number">PLANET 01</div>
+
+        <h3>Lemura Bags</h3>
+
+        <div class="category">
+          Digital Marketing & Branding
+        </div>
+
+        <p>
+          Managed branding and product listings across
+          Facebook and Instagram. Planned social media,
+          SEO and sales strategies to improve online visibility.
+        </p>
+
+        <div class="project-result">
+          ₹11,500 Revenue · 4.56% Conversion
+        </div>
+
+      </article>
+
+
+      <article class="glass project">
+
+        <div class="project-number">PLANET 02</div>
+
+        <h3>Amul Supply Chain</h3>
+
+        <div class="category">
+          Supply Chain & Operations
+        </div>
+
+        <p>
+          Analyzed Amul's end-to-end supply chain covering
+          procurement, production, inventory, warehousing
+          and distribution.
+        </p>
+
+        <div class="project-result">
+          Data-driven operational recommendations
+        </div>
+
+      </article>
+
+
+      <article class="glass project">
+
+        <div class="project-number">PLANET 03</div>
+
+        <h3>Glow & Go</h3>
+
+        <div class="category">
+          Digital Product & Marketing
+        </div>
+
+        <p>
+          Developed and launched a digital skincare product,
+          created a landing page and designed a customer
+          purchase funnel.
+        </p>
+
+        <div class="project-result">
+          ₹10,000+ Revenue · 4% Conversion
+        </div>
+
+      </article>
+
+
+      <article class="glass project">
+
+        <div class="project-number">PLANET 04</div>
+
+        <h3>August Bioscience</h3>
+
+        <div class="category">
+          Affiliate Marketing
+        </div>
+
+        <p>
+          Managed 10+ affiliate marketing campaigns across
+          Instagram and Facebook using targeted promotional
+          strategies.
+        </p>
+
+        <div class="project-result">
+          15% Lead Conversion Rate
+        </div>
+
+      </article>
+
+
+      <article class="glass project">
+
+        <div class="project-number">PLANET 05</div>
+
+        <h3>Rootsy — Brand the Unbranded</h3>
+
+        <div class="category">
+          Branding & Strategy
+        </div>
+
+        <p>
+          Led a five-member team to develop branding,
+          pricing, packaging and promotional strategies
+          for an unbranded product.
+        </p>
+
+        <div class="project-result">
+          ₹12,000 Revenue · "From Soil to Soul"
+        </div>
+
+      </article>
+
+
+      <article class="glass project">
+
+        <div class="project-number">PLANET 06</div>
+
+        <h3>Escort Kubota</h3>
+
+        <div class="category">
+          Financial Analysis
+        </div>
+
+        <p>
+          Analyzed three years of financial statements and
+          calculated 10+ financial ratios covering liquidity,
+          profitability, solvency and efficiency.
+        </p>
+
+        <div class="project-result">
+          Excel-based Financial Analysis
+        </div>
+
+      </article>
+
+
+      <article class="glass project">
+
+        <div class="project-number">PLANET 07</div>
+
+        <h3>Life Expectancy Patterns</h3>
+
+        <div class="category">
+          Data Analytics
+        </div>
+
+        <p>
+          Examined World Bank and WHO datasets covering
+          13 Asian countries using descriptive statistics,
+          correlation and regression analysis.
+        </p>
+
+        <div class="project-result">
+          Dashboards · Forecasting · Data Insights
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+     SKILLS
+========================= -->
+
+<section id="skills">
+
+  <div class="container reveal">
+
+    <div class="section-title">
+      <small>04 — Skills</small>
+      <h2>My constellation.</h2>
+      <p>
+        Tools and abilities that form my professional toolkit.
+        Hover over a skill.
+      </p>
+    </div>
+
+    <div class="glass" style="padding:35px">
+
+      <div class="skills-wrap">
+
+        <div class="skill" data-tip="Data analysis, formulas and dashboards">
+          MS Excel
+        </div>
+
+        <div class="skill">
+          Power BI
+        </div>
+
+        <div class="skill">
+          PowerPoint
+        </div>
+
+        <div class="skill">
+          Google Sheets
+        </div>
+
+        <div class="skill">
+          Canva
+        </div>
+
+        <div class="skill">
+          Google Analytics
+        </div>
+
+        <div class="skill">
+          WordPress
+        </div>
+
+        <div class="skill">
+          Blogger
+        </div>
+
+        <div class="skill">
+          ERP Systems
+        </div>
+
+        <div class="skill">
+          Digital Marketing
+        </div>
+
+        <div class="skill">
+          SEO
+        </div>
+
+        <div class="skill">
+          Social Media Marketing
+        </div>
+
+        <div class="skill">
+          Branding
+        </div>
+
+        <div class="skill">
+          Marketing Strategy
+        </div>
+
+        <div class="skill">
+          Operations
+        </div>
+
+        <div class="skill">
+          Production Planning
+        </div>
+
+        <div class="skill">
+          Quality Management
+        </div>
+
+        <div class="skill">
+          Data Analysis
+        </div>
+
+        <div class="skill">
+          Negotiation
+        </div>
+
+        <div class="skill">
+          Adaptability
+        </div>
+
+        <div class="skill">
+          Selling
+        </div>
+
+        <div class="skill">
+          Leadership
+        </div>
+
+        <div class="skill">
+          Teamwork
+        </div>
+
+        <div class="skill">
+          Communication
+        </div>
+
+        <div class="skill">
+          Problem Solving
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+     EDUCATION
+========================= -->
+
+<section id="education">
+
+  <div class="container reveal">
+
+    <div class="section-title">
+      <small>05 — Education</small>
+      <h2>Where I learned.</h2>
+    </div>
+
+    <div class="education-grid">
+
+      <div class="glass education-card">
+
+        <div class="year">
+          AUG 2025 — PRESENT
+        </div>
+
+        <h3>Master of Business Administration</h3>
+
+        <p>
+          Digital Marketing & Operations
+          <br>
+          Lovely Professional University
+          <br>
+          Academic Score: 8.1
+        </p>
+
+      </div>
+
+
+      <div class="glass education-card">
+
+        <div class="year">
+          JUN 2022 — APR 2025
+        </div>
+
+        <h3>Bachelor of Science</h3>
+
+        <p>
+          Mathematics
+          <br>
+          MCM DAV College
+          <br>
+          Kangra
+        </p>
+
+      </div>
+
+
+      <div class="glass education-card">
+
+        <div class="year">
+          AUG 2021 — AUG 2022
+        </div>
+
+        <h3>Intermediate</h3>
+
+        <p>
+          D.A.V Sr. Sec. Public School
+          <br>
+          Percentage: 70%
+          <br>
+          Dehra, Himachal Pradesh
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+     CERTIFICATES
+========================= -->
+
+<section id="certificates">
+
+  <div class="container reveal">
+
+    <div class="section-title">
+      <small>06 — Certifications</small>
+      <h2>Milestones.</h2>
+    </div>
+
+    <div class="certificates">
+
+      <div class="glass certificate">
+
+        <div class="cert-icon">✦</div>
+
+        <div>
+          <h4>Tally with GST</h4>
+          <p>Aug 2024 — Aug 2025</p>
+        </div>
+
+      </div>
+
+
+      <div class="glass certificate">
+
+        <div class="cert-icon">⌘</div>
+
+        <div>
+          <h4>Microsoft Excel</h4>
+          <p>Data entry, formulas, charts & basic analysis</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section id="contact" class="contact">
+
+  <div class="container reveal">
+
+    <div class="glass contact-box">
+
+      <div class="eyebrow">
+        Final Destination
+      </div>
+
+      <h2>Let's connect.</h2>
+
+      <p>
+        Whether it's a marketing idea, an operations challenge,
+        a project opportunity or simply a conversation —
+        I'd love to hear from you.
+      </p>
+
+      <div class="contact-links">
+
+        <a
+          class="contact-link"
+          href="mailto:bhuriapalak@gmail.com">
+          ✉ Email
+        </a>
+
+        <a
+          class="contact-link"
+          href="tel:+917807794958">
+          ☎ Phone
+        </a>
+
+        <a
+          class="contact-link"
+          href="https://www.linkedin.com/in/palakbhuria-694608385/"
+          target="_blank">
+          in LinkedIn
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Palak Bhuria · Designed beyond the ordinary.
+</footer>
+
+<script>
+
+/* =========================
+   MOUSE PARALLAX
+========================= */
+
+const solarSystem =
+document.getElementById("solarSystem");
+
+let mouseX = 0;
+let mouseY = 0;
+
+document.addEventListener("mousemove",(e)=>{
+
+  mouseX =
+    (e.clientX / window.innerWidth - .5) * 20;
+
+  mouseY =
+    (e.clientY / window.innerHeight - .5) * 20;
+
+});
+
+function parallax(){
+
+  solarSystem.style.transform =
+    `translate(calc(-50% + ${mouseX}px),
+               calc(-50% + ${mouseY}px))`;
+
+  requestAnimationFrame(parallax);
+
+}
+
+parallax();
+
+
+/* =========================
+   SCROLL REVEAL
+========================= */
+
+const revealElements =
+document.querySelectorAll(".reveal");
+
+const observer =
+new IntersectionObserver(
+(entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add("active");
+    }
+  });
+},
+{
+  threshold:.12
+});
+
+revealElements.forEach(el=>{
+  observer.observe(el);
+});
+
+
+/* =========================
+   SKILL TOOLTIP
+========================= */
+
+document.querySelectorAll(".skill")
+.forEach(skill=>{
+
+  const text =
+    skill.getAttribute("data-tip");
+
+  if(text){
+    skill.style.setProperty(
+      "--tooltip",
+      `"${text}"`
+    );
+  }
+
+});
+
+
+/* =========================
+   ACTIVE NAV
+========================= */
+
+const sections =
+document.querySelectorAll("section");
+
+const navLinks =
+document.querySelectorAll(".nav-links a");
+
+window.addEventListener("scroll",()=>{
+
+  let current = "";
+
+  sections.forEach(section=>{
+
+    const sectionTop =
+      section.offsetTop - 200;
+
+    if(window.scrollY >= sectionTop){
+      current = section.getAttribute("id");
+    }
+
+  });
+
+  navLinks.forEach(link=>{
+
+    link.style.color = "";
+
+    if(link.getAttribute("href") === "#"+current){
+      link.style.color = "#ffc85b";
+    }
+
+  });
+
+});
+
+
+/* =========================
+   PLANET SLOW MOTION ON MOBILE
+========================= */
+
+if(window.innerWidth < 650){
+
+  document.querySelector(".po1")
+    .style.animationDuration = "16s";
+
+  document.querySelector(".po2")
+    .style.animationDuration = "24s";
+
+  document.querySelector(".po3")
+    .style.animationDuration = "34s";
+
+  document.querySelector(".po4")
+    .style.animationDuration = "47s";
+
+  document.querySelector(".po5")
+    .style.animationDuration = "65s";
+
+  document.querySelector(".po6")
+    .style.animationDuration = "82s";
+
+}
+
+</script>
+
+</body>
+</html>
